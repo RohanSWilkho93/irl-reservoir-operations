@@ -1,7 +1,7 @@
-# Decoding Reservoir Operations with Inverse Reinforcement Learning
+# Characterizing Reservoir Operations with Inverse Reinforcement Learning
 
 A collection of inverse reinforcement learning (IRL) methods that **recover the
-operating policy — and the implied reward — of a real reservoir from its observed
+operating policy and the implied reward of a real reservoir from its observed
 storage/inflow/release record**. Each method trains an agent to imitate the human
 operator, then interrogates it with closed-loop simulation, a learned reward
 landscape, and SHAP attributions.
@@ -10,7 +10,7 @@ All methods share one data pipeline, one config scheme, and one results layout;
 each lives in its own package with its own detailed README.
 
 > 📄 **Associated paper.** This repository accompanies the paper 
-> **"Decoding decision-making in managed hydrologic systems with inverse reinforcement learning"**, currently under review at *Water Resources Research*.
+> **"Characterizing decision-making in managed hydrologic systems with inverse reinforcement learning"**, https://essopenarchive.org/doi/full/10.22541/essoar.15013219/v1, Currently under review at *Water Resources Research*.
 
 ## Methods
 
